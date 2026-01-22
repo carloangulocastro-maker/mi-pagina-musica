@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sube Tu Música - Plataforma para Artistas Independientes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        input, textarea, button {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>¡Sube Tu Música!</h1>
+        <p>Bienvenido a nuestra plataforma para músicos y artistas independientes. Comparte tus creaciones con el mundo.</p>
+        <form action="/upload" method="post" enctype="multipart/form-data">
+            <input type="text" name="artist_name" placeholder="Nombre del Artista" required>
+            <input type="text" name="song_title" placeholder="Título de la Canción" required>
+            <textarea name="description" placeholder="Descripción (opcional)" rows="4"></textarea>
+            <input type="file" name="music_file" accept="audio/*" required>
+            <button type="submit">Subir Música</button>
+        </form>
+        <p>Nota: Esta página es un ejemplo. Para funcionalidad real, contacta a un desarrollador web.</p>
+    </div>
+</body>
+</html>
